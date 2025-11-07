@@ -1,0 +1,17 @@
+body {
+  scroll-behavior: smooth;
+}
+
+.carousel-item img {
+  height: 80vh;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.carousel-caption {
+  bottom: 30%;
+}
+
+footer {
+  font-size: 0.9rem;
+}
